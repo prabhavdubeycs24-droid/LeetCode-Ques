@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3697-compute-decimal-representation](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3697-compute-decimal-representation) |
 | [3731-find-missing-elements](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3840-house-robber-v](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3840-house-robber-v) |
 ## Two Pointers
 |  |
 | ------- |
@@ -948,6 +949,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2560-house-robber-iv](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2560-house-robber-iv) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3840-house-robber-v](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3840-house-robber-v) |
 ## Bracket Sequences
 |  |
 | ------- |
