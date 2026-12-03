@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0368-largest-divisible-subset) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0403-frog-jump](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0403-frog-jump) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -928,6 +929,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0338-counting-bits) |
 | [0354-russian-doll-envelopes](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0368-largest-divisible-subset) |
+| [0403-frog-jump](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0403-frog-jump) |
 | [0494-target-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0516-longest-palindromic-subsequence) |
