@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0403-frog-jump](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -943,6 +944,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0368-largest-divisible-subset) |
 | [0403-frog-jump](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0516-longest-palindromic-subsequence) |
@@ -1072,6 +1074,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0494-target-sum) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Complete Knapsack
@@ -1081,6 +1084,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0494-target-sum) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Longest Common Subsequence
