@@ -6,16 +6,16 @@ class MedianFinder {
         pq2 = new PriorityQueue<>(Collections.reverseOrder());
     }
     
-    public void addNum(int num) {
+    public void addNum(int val) {
         if(pq2.size()==0){
-            pq2.add(num);
+            pq2.add(val);
             return;
         }
-        if(num>pq2.peek()){
-            pq1.add(num);
+        if(pq2.peek()>val){
+            pq2.add(val);
         }
         else{
-            pq2.add(num);
+            pq1.add(val);
         }
         if(Math.abs(pq1.size()-pq2.size())>1){
             if(pq1.size()>pq2.size()){
@@ -31,7 +31,7 @@ class MedianFinder {
     
     public double findMedian() {
         if(pq1.size()==pq2.size()){
-            return ((pq1.peek()+pq2.peek())/2.0);
+            return ((long)pq1.peek() + pq2.peek()) / 2.0;
         }
         else{
             if(pq1.size()>pq2.size()){
