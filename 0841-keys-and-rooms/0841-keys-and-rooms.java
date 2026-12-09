@@ -8,10 +8,10 @@ class Solution {
         while(q.size()!=0){
             int x = q.remove();
             visited[x]=true;
-            for(int j=0;j<room.get(x).size();j++){
-                if(visited[room.get(x).get(j)]==false){
-                    q.add(room.get(x).get(j));
-                    visited[room.get(x).get(j)]=true;
+            for(int ele : room.get(x)){
+                if(!visited[ele]){
+                    q.add(ele);
+                    visited[ele]=true;
                 }
             }
         }
