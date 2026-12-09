@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0215-kth-largest-element-in-an-array) |
 | [0221-maximal-square](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0221-maximal-square) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -696,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0404-sum-of-left-leaves) |
@@ -898,6 +901,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0547-number-of-provinces) |
 ## Matrix
 |  |
@@ -906,6 +910,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
