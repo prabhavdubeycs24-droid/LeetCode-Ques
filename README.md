@@ -503,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0662-maximum-width-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 | [0814-binary-tree-pruning](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0814-binary-tree-pruning) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0872-leaf-similar-trees) |
@@ -713,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -906,6 +908,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
@@ -1140,5 +1143,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
