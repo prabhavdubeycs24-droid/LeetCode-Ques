@@ -19,11 +19,13 @@ class Solution {
         int count = 0 ; 
         for(int i=0;i<rooms.size();i++){
             if(!visited[i]){
+                if(count>=1){
+                    return false;
+                }
                 count++;
                 bfs(i,visited,rooms);
             }
         }
-        if(count==1) return true;
-        return false;
+        return true;
     }
 }
