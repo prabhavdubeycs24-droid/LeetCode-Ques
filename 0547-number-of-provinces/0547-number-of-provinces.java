@@ -1,28 +1,28 @@
 class Solution {
-    public static void bfs(int i ,boolean[] visited , int[][] arr){
+    public static void bfs(int idx , boolean[] visited , int[][] arr){
         Queue<Integer> q = new LinkedList<>();
-        q.add(i);
-        visited[i]=true;
+        q.add(idx);
+        visited[idx]=true;
         while(q.size()!=0){
             int x = q.remove();
-            for(int j =0 ;j<arr.length;j++){
-                if(arr[x][j]==1 && !visited[j]){
-                    q.add(j);
-                    visited[j]=true;
+            for(int i=0;i<arr[x].length;i++){
+                if(arr[x][i]==1 && !visited[i]){
+                    visited[i]=true;
+                    q.add(i);
                 }
             }
         }
     }
     public int findCircleNum(int[][] arr) {
-        int count =0 ;
+        int count = 0 ; 
         int n = arr.length;
         boolean[] visited = new boolean[n];
-        for(int i=0;i<arr.length;i++){
+        for(int i=0;i<n;i++){
             if(!visited[i]){
-                bfs(i,visited,arr);
                 count++;
+                bfs(i,visited,arr);
             }
         }
-        return count ; 
+        return count ;
     }
 }
