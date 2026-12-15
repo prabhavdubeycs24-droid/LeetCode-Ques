@@ -33,11 +33,13 @@ class Solution {
             pair p = pq.remove();
             int nn = p.node;
             int d = p.dist;
-            for(int i=0;i<adj.get(nn-1).size();i++){
-                int new_dist=d+adj.get(nn-1).get(i).dist;
-                if(new_dist<dist[adj.get(nn-1).get(i).node-1]){
-                    dist[adj.get(nn-1).get(i).node-1]=new_dist;
-                    pq.add(new pair(adj.get(nn-1).get(i).node,new_dist));
+            if(dist[nn-1]>=d){
+                for(int i=0;i<adj.get(nn-1).size();i++){
+                    int new_dist=d+adj.get(nn-1).get(i).dist;
+                    if(new_dist<dist[adj.get(nn-1).get(i).node-1]){
+                        dist[adj.get(nn-1).get(i).node-1]=new_dist;
+                        pq.add(new pair(adj.get(nn-1).get(i).node,new_dist));
+                    }
                 }
             }
         }
