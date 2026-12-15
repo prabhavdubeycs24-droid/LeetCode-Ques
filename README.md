@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 | [1552-magnetic-force-between-two-balls](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1552-magnetic-force-between-two-balls) |
 | [1572-matrix-diagonal-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1572-matrix-diagonal-sum) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -459,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1046-last-stone-weight) |
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 ## Merge Sort
 |  |
 | ------- |
@@ -526,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -736,6 +739,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1971-find-if-path-exists-in-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Backtracking
@@ -829,6 +833,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1552-magnetic-force-between-two-balls](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1552-magnetic-force-between-two-balls) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
@@ -926,6 +931,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
@@ -946,6 +952,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1572-matrix-diagonal-sum) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2304-minimum-path-cost-in-a-grid) |
 ## Quicksort
 |  |
@@ -1196,4 +1203,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
+| [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
