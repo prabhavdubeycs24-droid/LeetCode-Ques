@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1470-shuffle-the-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1480-running-sum-of-1d-array) |
+| [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 | [1552-magnetic-force-between-two-balls](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1552-magnetic-force-between-two-balls) |
 | [1572-matrix-diagonal-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1572-matrix-diagonal-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1046-last-stone-weight) |
+| [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 ## Merge Sort
 |  |
 | ------- |
@@ -1164,6 +1166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
+| [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 | [1791-find-center-of-star-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
@@ -1187,8 +1190,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
