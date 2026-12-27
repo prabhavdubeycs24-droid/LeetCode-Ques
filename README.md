@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3840-house-robber-v](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3840-house-robber-v) |
+| [3842-toggle-light-bulbs](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2956-find-common-elements-between-two-arrays](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3731-find-missing-elements](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -563,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2181-merge-nodes-in-between-zeros](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2295-replace-elements-in-an-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
@@ -811,6 +814,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2785-sort-vowels-in-a-string](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/2785-sort-vowels-in-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
