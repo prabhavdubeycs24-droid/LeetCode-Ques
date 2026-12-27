@@ -462,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0658-find-k-closest-elements) |
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1046-last-stone-weight) |
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
@@ -520,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0814-binary-tree-pruning](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0814-binary-tree-pruning) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0872-leaf-similar-trees) |
@@ -740,6 +742,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -1012,6 +1015,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0746-min-cost-climbing-stairs](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0746-min-cost-climbing-stairs) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0931-minimum-falling-path-sum) |
 | [1035-uncrossed-lines](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1035-uncrossed-lines) |
@@ -1183,6 +1187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 | [1791-find-center-of-star-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1791-find-center-of-star-graph) |
@@ -1208,6 +1213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
