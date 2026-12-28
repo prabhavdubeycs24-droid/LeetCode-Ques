@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 | [1552-magnetic-force-between-two-balls](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1552-magnetic-force-between-two-balls) |
 | [1572-matrix-diagonal-sum](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1572-matrix-diagonal-sum) |
+| [1584-min-cost-to-connect-all-points](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
@@ -944,6 +945,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1020-number-of-enclaves) |
+| [1584-min-cost-to-connect-all-points](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
@@ -1190,6 +1192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0841-keys-and-rooms) |
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
+| [1584-min-cost-to-connect-all-points](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1584-min-cost-to-connect-all-points) |
 | [1791-find-center-of-star-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
@@ -1221,4 +1224,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1514-path-with-maximum-probability) |
 | [1631-path-with-minimum-effort](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1631-path-with-minimum-effort) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/prabhavdubeycs24-droid/LeetCode-Ques/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
