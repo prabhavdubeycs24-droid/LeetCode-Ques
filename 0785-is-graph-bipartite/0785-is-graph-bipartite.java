@@ -1,37 +1,37 @@
 class Solution {
-    public static void bfs(int idx , int[] visited,int[][] graph){
+    public static void bfs(int idx , int[] visited , int[][] graph){
         Queue<Integer> q = new LinkedList<>();
         q.add(idx);
-        visited[idx]=1;
         while(q.size()!=0){
-            int x = q.remove();
+            int x= q.remove();
             for(int i=0;i<graph[x].length;i++){
                 if(visited[graph[x][i]]==visited[x]){
-                    flag=false;
+                    flag = false;
+                    return;
                 }
-                if(visited[graph[x][i]]==0){
-                    q.add(graph[x][i]);
-                    if(visited[x]==2){
-                        visited[graph[x][i]]=1;
-                    }
-                    else{
+                else if(visited[graph[x][i]]==0){
+                    if(visited[x]==1){
                         visited[graph[x][i]]=2;
                     }
+                    else{
+                        visited[graph[x][i]]=1;
+                    }
+                    q.add(graph[x][i]);
                 }
             }
         }
     }
-    public static boolean flag ;
+    static boolean flag ; 
     public boolean isBipartite(int[][] graph) {
-        int n = graph.length;
-        int[] visited = new int[n]; // 1 and 2 for colour rep , intially 0
+        int v = graph.length;
+        int[] visited = new int[v];
         flag = true;
-        for(int i=0;i<n;i++){
+        for(int i=0;i<graph.length;i++){
             if(visited[i]==0){
-                bfs(i,visited,graph);
-                if(!flag) return false;
+                visited[i]=1;
+                 bfs(i,visited,graph);
             }
         }
-        return true;
+        return flag ; 
     }
 }
